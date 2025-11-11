@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CréaPulse - Innovation Web Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/css/intlTelInput.css"/>
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <div class="theme-toggle">
+        <button class="theme-btn light active" data-theme="light">
+            <i class="fas fa-sun"></i>
+        </button>
+        <button class="theme-btn dark" data-theme="dark">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="#accueil" class="logo">CréaPulse</a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#temoignages" class="nav-link">Témoignages</a></li>
+
+                <li><a href="https://wa.me/2250508090034?text=Bonjour, je veux en savoir plus sur vos services pour un projet web" class="nav-cta" target="_blank">Contactez-nous</a></li>
+            </ul>
+
+            <div class="burger" id="burger">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-bg"></div>
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <i class="fas fa-rocket"></i>
+                        <span>Disponible pour vos projets</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Créateur d'<span class="hero-highlight">expériences web/mobile</span> qui convertissent
+                    </h1>
+                    
+                    <p class="hero-description">
+                        Designers & développeurs web passionnés, nous transformons vos idées en solutions digitales exceptionnelles qui captivent vos utilisateurs et boostent votre business.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Discutons de votre projet</a>
+                        <a href="#contact" class="btn btn-secondary">Demander un devis </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-dot dot-red"></div>
+                            <div class="window-dot dot-yellow"></div>
+                            <div class="window-dot dot-green"></div>
+                        </div>
+                        <div class="code-content">
+                            <div class="code-line">
+                                <span class="code-keyword">const</span> 
+                                <span>success</span> = 
+                                <span class="code-keyword">await</span>
+                            </div>
+                            <div class="code-line">
+                                &nbsp;&nbsp;<span class="code-string">'votre-projet'</span>
+                            </div>
+                            <div class="code-line">
+                                &nbsp;&nbsp;.<span class="code-keyword">transform</span>()
+                            </div>
+                            <div class="code-line">
+                                <span class="code-comment">// Magic happens here ✨</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- Services Section -->
+    <section class="services fade-in" id="services">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Services</span>
+                <h2 class="section-title">Solutions complètes pour votre digital</h2>
+                <p class="section-subtitle">
+                    De la conception à la maintenance, nous vous accompagnons à chaque étape de votre projet.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="service-title">Design & UX/UI</h3>
+                    <p class="service-description">
+                        Création d'interfaces intuitives et esthétiques qui offrent une expérience utilisateur exceptionnelle.
+                    </p>
+                    <ul class="service-features">
+                        <li>Wireframing & prototypage</li>
+                        <li>Design system & guidelines</li>
+                        <li>Tests utilisateur</li>
+                        <li>Optimisation conversion</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Développement Web</h3>
+                    <p class="service-description">
+                        Sites web sur mesure, rapides et sécurisés, adaptés à tous les appareils et optimisés pour le SEO.
+                    </p>
+                    <ul class="service-features">
+                        <li>Sites vitrine & corporates</li>
+                        <li>Applications web complexes</li>
+                        <li>Intégrations API</li>
+                        <li>Performance & sécurité</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="service-title">E-commerce</h3>
+                    <p class="service-description">
+                        Boutiques en ligne performantes avec gestion complète des ventes et expérience d'achat optimisée.
+                    </p>
+                    <ul class="service-features">
+                        <li>Shopify & WooCommerce</li>
+                        <li>Paiements sécurisés</li>
+                        <li>Gestion des stocks</li>
+                        <li>Analytics & reporting</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="service-title">Optimisation & SEO</h3>
+                    <p class="service-description">
+                        Amélioration des performances et du référencement pour maximiser votre visibilité et vos conversions.
+                    </p>
+                    <ul class="service-features">
+                        <li>Audit technique complet</li>
+                        <li>Optimisation vitesse</li>
+                        <li>SEO on-page & technique</li>
+                        <li>Monitoring continu</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Portfolio Section -->
+    <section class="portfolio fade-in" id="portfolio">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Portfolio</span>
+                <h2 class="section-title">Projets qui inspirent</h2>
+                <p class="section-subtitle">
+                    Une sélection de nos réalisations récentes qui illustrent notre vision créative.
+                </p>
+            </div>
+
+            <div class="portfolio-tabs">
+                <button class="tab-btn active" data-filter="all">Tous</button>
+                <button class="tab-btn" data-filter="web">Sites Web</button>
+                <button class="tab-btn" data-filter="ecommerce">E-commerce</button>
+                <button class="tab-btn" data-filter="app">Applications</button>
+            </div>
+
+            <div class="portfolio-grid" id="portfolio-grid">
+                <div class="portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-image">
+                        <i class="fas fa-store"></i>
+                        <div class="portfolio-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-category">E-commerce</div>
+                        <h3 class="portfolio-title">Boutique Mode Premium</h3>
+                        <p class="portfolio-description">
+                            Plateforme e-commerce haut de gamme avec expérience d'achat immersive et personnalisation avancée.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <i class="fas fa-building"></i>
+                        <div class="portfolio-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-category">Site Web</div>
+                        <h3 class="portfolio-title">Cabinet d'Architecture</h3>
+                        <p class="portfolio-description">
+                            Site vitrine élégant avec portfolio interactif et visualisation 3D des projets architecturaux.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="app">
+                    <div class="portfolio-image">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div class="portfolio-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-category">Application</div>
+                        <h3 class="portfolio-title">App Gestion Projet</h3>
+                        <p class="portfolio-description">
+                            Application web collaborative pour la gestion de projets avec tableau de bord temps réel.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <i class="fas fa-utensils"></i>
+                        <div class="portfolio-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-category">Site Web</div>
+                        <h3 class="portfolio-title">Restaurant Gastronomique</h3>
+                        <p class="portfolio-description">
+                            Site vitrine avec réservation en ligne, menu dynamique et galerie immersive.
+                        </p>
+                    </div>
+                </div>
+
+                
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials fade-in" id="temoignages">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Témoignages</span>
+                <h2 class="section-title">Ils nous font confiance</h2>
+                <p class="section-subtitle">
+                    Découvrez les retours de nos clients sur nos collaborations.
+                </p>
+            </div>
+
+            <div class="testimonials-container">
+                <div class="testimonial-slider">
+                    <div class="testimonial-track" id="testimonial-track">
+                        <div class="testimonial-slide">
+                            <p class="testimonial-quote">
+                                "CréaPulse a complètement transformé notre présence en ligne. Le nouveau site a augmenté nos conversions de 250% en 6 mois. Un vrai game-changer pour notre business !"
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">MD</div>
+                                <div class="author-info">
+                                    <h4>Marie Dubois</h4>
+                                    <p>CEO - Fashion Store</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <p class="testimonial-quote">
+                                "Expertise technique remarquable et créativité sans limite. Notre application web dépasse toutes nos attentes. Je recommande vivement !"
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">PM</div>
+                                <div class="author-info">
+                                    <h4>Pierre Martin</h4>
+                                    <p>CTO - Tech Startup</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <p class="testimonial-quote">
+                                "Un partenaire de confiance qui comprend nos enjeux business. Notre portfolio en ligne nous apporte maintenant 10x plus de prospects qualifiés."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">SL</div>
+                                <div class="author-info">
+                                    <h4>Sophie Laurent</h4>
+                                    <p>Architecte - Studio Design</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-controls">
+                    <span class="control-dot active" data-slide="0"></span>
+                    <span class="control-dot" data-slide="1"></span>
+                    <span class="control-dot" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Contact</span>
+                <h2 class="section-title">Créons quelque chose d'exceptionnel</h2>
+                <p class="section-subtitle">
+                    Prêt à donner vie à votre vision ? Discutons de votre projet dès aujourd'hui.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Connectons-nous</h3>
+                    <p>Chaque grand projet commence par une conversation. Je suis là pour écouter vos idées et vous proposer la meilleure solution.</p>
+
+                    <div class="contact-methods">
+                        <a href="https://wa.me/2250508090034?text=Bonjour, je veux en savoir plus sur vos services pour un projet web" class="contact-method whatsapp-method" target="_blank">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>Réponse immédiate</p>
+                            </div>
+                        </a>
+
+                        <a href="tel:+2250508090034" class="contact-method phone-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>Appel direct</p>
+                            </div>
+                        </a>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>creapulse001@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-calendar"></i>
+                            </div>
+                            <div>
+                                <h4>Rendez-vous</h4>
+                                <p>Planifions un appel</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-grid">
+                       
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form" method="POST">
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="prenom" class="form-label">Prénom *</label>
+                            <input type="text" id="prenom" name="prenom" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="nom" class="form-label">Nom *</label>
+                            <input type="text" id="nom" name="nom" class="form-input" required>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+
+                         <div class="form-group">
+                            <label for="number" class="form-label">Numéro *</label>
+                            <input type="tel" id="phone" name="phone" pattern="^\+?[0-9\s\-]{8,15}$" required class="form-input" required>
+                        </div>
+                       
+                    </div>
+            
+                       
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Parlez-moi de votre projet *</label>
+                        <textarea id="message" name="message" class="form-textarea" placeholder="Décrivez votre vision, vos objectifs et vos contraintes..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        Envoyer ma demande
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>CréaPulse</h3>
+                    <p>Expert en création web, Nous donnons vie à vos idées avec passion et expertise technique. Ensemble, créons l'expérience digitale de demain.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <a href="#services">Services</a>
+                    <a href="#accueil">Accueil</a>
+                    <a href="#temoignages">Témoignages</a>
+                    <a href="#portfolio">Portfolio</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <a href="#services">Design UX/UI</a>
+                    <a href="#services">Développement</a>
+                    <a href="#services">E-commerce</a>
+                    <a href="#services">Optimisation</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="mailto:creapulse001@gmail.com">creapulse001@gmail.com</a>
+                    <a href="tel:+2250508090034">+2250508090034</a>
+                    <a href="#contact">Formulaire</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 CréaPulse. Tous droits réservés. Créé avec passion 💙</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/2250508090034?text=Bonjour, je veux en savoir plus sur vos services pour un projet web" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script src="scripts.js" defer></script>
+
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/js/intlTelInput.min.js"></script>
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/js/utils.js"></script>
+</body>
+</html>
